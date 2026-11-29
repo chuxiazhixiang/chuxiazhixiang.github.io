@@ -1,12 +1,19 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
-nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+description: Curriculum vitae
+nav: false
+nav_order: 3
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/wenyu-site.css' | relative_url }}">
+
+<div class="academic-placeholder-page">
+  <p>
+    <strong data-i18n="cv.emptyTitle">Curriculum vitae forthcoming</strong>
+    <span data-i18n="cv.emptyBody">The full CV will be added here.</span>
+  </p>
+</div>
+
+<script src="{{ '/assets/js/wenyu-site.js' | relative_url }}" defer></script>

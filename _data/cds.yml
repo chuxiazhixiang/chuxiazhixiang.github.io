@@ -1,0 +1,1052 @@
+---
+# Albums displayed in the CD collection. Scan entries point to web-sized copies.
+- album: "At First"
+  artist: "Asian melancholic"
+  year: 2015
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2015-cd631ee51cee.webp
+- album: "輪廻"
+  artist: "ATOLS"
+  year: 2026
+  updated: "2026-11-29"
+  cover: /assets/img/cds/atols-2026-rinne.webp
+  scans:
+    - image: /assets/img/cds/scans/atols-2026-rinne/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+      redaction: signature
+    - image: /assets/img/cds/scans/atols-2026-rinne/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/atols-2026-rinne/01-booklet-003.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/atols-2026-rinne/02-disc.bin
+      width: 1422
+      height: 1422
+      part: "Disc"
+    - image: /assets/img/cds/scans/atols-2026-rinne/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/atols-2026-rinne/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+- album: "美味しい水滴"
+  artist: "Ikitama"
+  year: 2015
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2015-a8f0d8636368.webp
+- album: "3枚の写真を見た日には"
+  artist: "Ikitama"
+  year: 2016
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2016-c21ab967c6c9.webp
+- album: "POPCITY DIARY"
+  artist: "POPFACES"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/popfaces-2024-popcity-diary.webp
+  scans:
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/01-cover.bin
+      width: 1536
+      height: 1536
+      part: "Front"
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/02-booklet-001.bin
+      width: 4429
+      height: 1477
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/02-booklet-002.bin
+      width: 4429
+      height: 1476
+      part: "Booklet"
+      page: 2
+      redaction: qr
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/03-disc.bin
+      width: 1420
+      height: 1416
+      part: "Disc"
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/04-back.bin
+      width: 1536
+      height: 1536
+      part: "Back"
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/06-sticker-001.bin
+      width: 533
+      height: 533
+      part: "Sticker"
+      page: 1
+    - image: /assets/img/cds/scans/popfaces-2024-popcity-diary/06-sticker-002.bin
+      width: 640
+      height: 586
+      part: "Sticker"
+      page: 2
+- album: "夢の鐘"
+  artist: "きくお"
+  year: 2009
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2009-yume-no-kane.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane/01-cover-inner.bin
+      width: 1418
+      height: 1418
+      part: "Inside cover"
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane/01-cover.bin
+      width: 1418
+      height: 1418
+      part: "Front"
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane/02-disc.bin
+      width: 1427
+      height: 1426
+      part: "Disc"
+- album: "夢の鐘 復刻版"
+  artist: "きくお"
+  year: 2009
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2009-yume-no-kane-reissue.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane-reissue/01-cover-inner.bin
+      width: 1435
+      height: 1412
+      part: "Inside cover"
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane-reissue/01-cover.bin
+      width: 1435
+      height: 1412
+      part: "Front"
+    - image: /assets/img/cds/scans/kikuo-2009-yume-no-kane-reissue/02-disc.bin
+      width: 1422
+      height: 1422
+      part: "Disc"
+- album: "DOZED OFF"
+  artist: "きくお"
+  year: 2010
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2010-dozed-off.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2010-dozed-off/01-booklet-001.bin
+      width: 4607
+      height: 1536
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2010-dozed-off/01-booklet-002.bin
+      width: 4607
+      height: 1536
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2010-dozed-off/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+- album: "KIKUOWORLD"
+  artist: "きくお"
+  year: 2011
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2011-kikuoworld.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/01-booklet-007.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "KIKUOWORLD 初回限定"
+  artist: "きくお"
+  year: 2011
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2011-1eb660f495e7.webp
+- album: "KIKUOWORLD 初回限定 復刻版"
+  artist: "きくお"
+  year: 2011
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2011-4aa7549c2d74.webp
+- album: "きくおミク"
+  artist: "きくお"
+  year: 2011
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2011-kikuo-miku.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/02-disc.bin
+      width: 1422
+      height: 1422
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "きくおミク a"
+  artist: "きくお"
+  year: 2011
+  updated: "2026-11-29"
+  cover: /assets/img/cds/kikuo-2011-kikuo-miku-a.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuo-miku-a/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "KIKUOWORLD2"
+  artist: "きくお"
+  year: 2012
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2012-3ce1aae3a149.webp
+- album: "きくおミク2"
+  artist: "きくお"
+  year: 2012
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2012-7f36c1415c02.webp
+- album: "きくおミク2 a"
+  artist: "きくお"
+  year: 2012
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2012-c2b3c8f59bf0.webp
+- album: "KIKUOWORLD3"
+  artist: "きくお"
+  year: 2013
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2013-24810e0fefea.webp
+- album: "KIKUOWORLD3 復刻版"
+  artist: "きくお"
+  year: 2013
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2013-58d09bcb4e6b.webp
+- album: "いきものの魂のゆくえ"
+  artist: "きくお"
+  year: 2013
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2013-b73d691b8703.webp
+- album: "きくおミク3"
+  artist: "きくお"
+  year: 2013
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2013-c9cc3b207958.webp
+- album: "きくおミク3 a"
+  artist: "きくお"
+  year: 2013
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2013-53ce82818b7a.webp
+- album: "KIKUOLAB #3"
+  artist: "きくお"
+  year: 2014
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2014-2e09b50fcede.webp
+  scans:
+    - image: /assets/img/cds/scans/cd-2014-2e09b50fcede/01-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+- album: "きくおミク0"
+  artist: "きくお"
+  year: 2014
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2014-f13b5afe0205.webp
+- album: "きくおミク4"
+  artist: "きくお"
+  year: 2014
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2014-7e245cbbce86.webp
+- album: "きくおLive"
+  artist: "きくお"
+  year: 2016
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2016-90e543c729f1.webp
+- album: "きくおミク5"
+  artist: "きくお"
+  year: 2017
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2017-bc88621e84ee.webp
+- album: "きくおミク6"
+  artist: "きくお"
+  year: 2019
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2019-822d380d9e75.webp
+- album: "きくおミク7"
+  artist: "きくお"
+  year: 2023
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2023-73a8b5c41467.webp
+- album: "「第一幕」収録曲ボカロver.CD Amazon.co.jp限定"
+  artist: "きくおはな"
+  year: 2016
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2016-632407b7c337.webp
+- album: "「第一幕」収録曲ボカロver.CD アニメイト限定"
+  artist: "きくおはな"
+  year: 2016
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2016-648cf00ca23c.webp
+- album: "第一幕"
+  artist: "きくおはな"
+  year: 2016
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2016-e435532ac053.webp
+- album: "「第二幕」アンコールCD特別盤 雲雲予報"
+  artist: "きくおはな"
+  year: 2017
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2017-64a61a689cee.webp
+- album: "「第二幕」収録曲ボカロver.CD アニメイト限定"
+  artist: "きくおはな"
+  year: 2017
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2017-ebcaaeefa1da.webp
+- album: "「第二幕」収録曲ボカロver.CD ヴィレッジヴァンガード限定"
+  artist: "きくおはな"
+  year: 2017
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2017-84afabbd4bd7.webp
+- album: "第二幕"
+  artist: "きくおはな"
+  year: 2017
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2017-5524a56ede3d.webp
+- album: "ずんだもんのファーストアルバムなのだ"
+  artist: "ずんだもん"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/zundamon-2024-first-album.webp
+  scans:
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/01-booklet-005.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/02-disc.bin
+      width: 1424
+      height: 1424
+      part: "Disc"
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/zundamon-2024-first-album/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "VOCALOID CRESCENDO"
+  artist: "でんの子P"
+  year: 2020
+  updated: "2026-11-29"
+  cover: /assets/img/cds/dennoko-p-2020-vocaloid-crescendo.webp
+  scans:
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/01-booklet-005.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/04-obi-inner.bin
+      width: 650
+      height: 1418
+      part: "Inside obi"
+    - image: /assets/img/cds/scans/dennoko-p-2020-vocaloid-crescendo/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "VOCALOID STEW"
+  artist: "でんの子P"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/dennoko-p-2024-vocaloid-stew.webp
+  scans:
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/02-disc.bin
+      width: 1426
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/04-obi-inner.bin
+      width: 650
+      height: 1418
+      part: "Inside obi"
+    - image: /assets/img/cds/scans/dennoko-p-2024-vocaloid-stew/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "すとれい"
+  artist: "とりぴよ"
+  year: 2025
+  updated: "2026-11-29"
+  cover: /assets/img/cds/toripiyo-2025-stray.webp
+  scans:
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/01-cover-inner.bin
+      width: 1418
+      height: 1418
+      part: "Inside cover"
+      redaction: qr
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/01-cover.bin
+      width: 1418
+      height: 1418
+      part: "Front"
+      redaction: signature
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/02-disc.bin
+      width: 1422
+      height: 1422
+      part: "Disc"
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/04-obi.bin
+      width: 472
+      height: 1418
+      part: "Obi"
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/06-bookmark-inner.bin
+      width: 473
+      height: 1359
+      part: "Back of bookmark"
+    - image: /assets/img/cds/scans/toripiyo-2025-stray/06-bookmark.bin
+      width: 472
+      height: 1358
+      part: "Bookmark"
+- album: "「ずんだエビフライ」メガ盛り弁当"
+  artist: "なみぐる"
+  year: 2023
+  updated: "2026-11-29"
+  cover: /assets/img/cds/namigroove-2023-zunda-ebifry.webp
+  scans:
+    - image: /assets/img/cds/scans/namigroove-2023-zunda-ebifry/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/namigroove-2023-zunda-ebifry/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/namigroove-2023-zunda-ebifry/01-booklet-003.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/namigroove-2023-zunda-ebifry/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+- album: "ずんだもんがいっぱい"
+  artist: "なみぐる"
+  year: 2023
+  updated: "2026-11-29"
+  cover: /assets/img/cds/namigroove-2023-zundamon-ga-ippai.webp
+  scans:
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+      redaction: signature
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/01-booklet-005.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 5
+      redaction: qr
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/02-disc.bin
+      width: 1427
+      height: 1428
+      part: "Disc"
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/03-back-inner.bin
+      width: 1772
+      height: 1394
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/03-back.bin
+      width: 1772
+      height: 1394
+      part: "Back"
+    - image: /assets/img/cds/scans/namigroove-2023-zundamon-ga-ippai/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
+- album: "ずんだバンド"
+  artist: "なみぐる"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/cd-2024-af28a8f65249.webp
+  scans:
+    - image: /assets/img/cds/scans/cd-2024-af28a8f65249/01-cover.bin
+      width: 1494
+      height: 1477
+      part: "Front"
+    - image: /assets/img/cds/scans/cd-2024-af28a8f65249/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+      redaction: qr
+- album: "ずんだバンド with をとは"
+  artist: "なみぐる"
+  year: 2025
+  updated: "2026-11-29"
+  cover: /assets/img/cds/namigroove-2025-zunda-band-with-otoha.webp
+  scans:
+    - image: /assets/img/cds/scans/namigroove-2025-zunda-band-with-otoha/01-cover.bin
+      width: 1512
+      height: 1500
+      part: "Signed cover"
+      redaction: signature
+    - image: /assets/img/cds/scans/namigroove-2025-zunda-band-with-otoha/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/namigroove-2025-zunda-band-with-otoha/03-back.bin
+      width: 1512
+      height: 1500
+      part: "Back"
+- album: "Namigroove at Shibuya"
+  artist: "なみぐる"
+  year: 2026
+  updated: "2026-11-29"
+  cover: /assets/img/cds/namigroove-2026-at-shibuya.webp
+  scans:
+    - image: /assets/img/cds/scans/namigroove-2026-at-shibuya/01-cover.bin
+      width: 1488
+      height: 1488
+      part: "Signed cover"
+      redaction: signature
+    - image: /assets/img/cds/scans/namigroove-2026-at-shibuya/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/namigroove-2026-at-shibuya/03-back.bin
+      width: 1488
+      height: 1488
+      part: "Back"
+      redaction: qr
+    - image: /assets/img/cds/scans/namigroove-2026-at-shibuya/04-sticker.bin
+      width: 704
+      height: 689
+      part: "Sticker"
+- album: "日本の夜"
+  artist: "平田義久"
+  year: 2025
+  updated: "2026-11-29"
+  cover: /assets/img/cds/hirata-yoshihisa-2025-nihon-no-yoru.webp
+  scans:
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-009.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-010.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 10
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/01-booklet-011.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 11
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/04-obi-inner.bin
+      width: 472
+      height: 1418
+      part: "Inside obi"
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/04-obi.bin
+      width: 472
+      height: 1418
+      part: "Obi"
+    - image: /assets/img/cds/scans/hirata-yoshihisa-2025-nihon-no-yoru/06-sticker.bin
+      width: 567
+      height: 568
+      part: "Sticker"
+- album: "真夜中は純潔"
+  artist: "椎名林檎"
+  year: 2001
+  updated: "2026-11-29"
+  cover: /assets/img/cds/shiina-ringo-2001-mayonaka-wa-junketsu.webp
+  scans:
+    - image: /assets/img/cds/scans/shiina-ringo-2001-mayonaka-wa-junketsu/front.bin
+      width: 1752
+      height: 1372
+      part: "Front"
+- album: "廻る日々誌 A"
+  artist: "海茶"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/umicha-2024-meguru-hibishi-a.webp
+  scans:
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+      redaction: signature
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/01-booklet-007.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/02-disc.bin
+      width: 1424
+      height: 1423
+      part: "Disc"
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+      redaction: puzzle
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+- album: "廻る日々誌 B"
+  artist: "海茶"
+  year: 2024
+  updated: "2026-11-29"
+  cover: /assets/img/cds/umicha-2024-meguru-hibishi-b.webp
+  scans:
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+      redaction: signature
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/01-booklet-007.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+      redaction: puzzle
+    - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+- album: "ヘクセンハウスに魔法をかけて"
+  artist: "海茶"
+  year: 2025
+  updated: "2026-11-29"
+  cover: /assets/img/cds/umicha-2025-hexenhaus.webp
+  scans:
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+      redaction: signature
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/01-booklet-005.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/02-disc.bin
+      width: 1424
+      height: 1424
+      part: "Disc"
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/umicha-2025-hexenhaus/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"

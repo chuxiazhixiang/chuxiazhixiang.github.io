@@ -1,34 +1,40 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: College of Control Science and Engineering, Zhejiang University, China
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image: avatar.jpg
+  image_circular: false
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<link rel="stylesheet" href="{{ '/assets/css/wenyu-site.css' | relative_url }}">
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+<div class="academic-home">
+  <div class="academic-intro">
+    <p data-i18n="home.bioAcademic">I am a Ph.D. student in the College of Control Science and Engineering at Zhejiang University, advised by Prof. Yue Wang. My research focuses on vision-language-action (VLA) models.</p>
+    <p data-i18n="home.bioPersonal">In my spare time, I enjoy gaming, watching anime, and listening to music. Zundamon is my favorite character noda! My favorite Vocaloid producers include namigroove, umicha, and Kikuo.</p>
+  </div>
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+  <section class="academic-section" aria-labelledby="selected-publications">
+    <div class="section-title-row">
+      <h2 id="selected-publications" data-i18n="home.publicationsTitle">Selected publications</h2>
+      <a href="{{ '/publications/' | relative_url }}" data-i18n="home.publicationsLink">All publications</a>
+    </div>
+    <p class="academic-empty" data-i18n="home.publicationsEmpty">Publication list forthcoming.</p>
+  </section>
+
+</div>
+
+<script src="{{ '/assets/js/wenyu-site.js' | relative_url | bust_file_cache }}" defer></script>

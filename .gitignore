@@ -1,5 +1,14 @@
 _site
 .bundle
+.build-gems/
+.bundle-bin/
+.bundle-build-user/
+.bundle-user/
+.gem-cache/
+.gem-spec-cache/
+.gems/
+/preview*.log
+/*.gem
 .DS_store
 .idea
 .jekyll-cache

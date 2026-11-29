@@ -1,6 +1,7 @@
 module.exports = {
   content: ["_site/**/*.html", "_site/**/*.js"],
-  css: ["_site/assets/css/*.css"],
+  // Site-specific styles include states applied dynamically by wenyu-site.js.
+  css: ["_site/assets/css/!(wenyu-site).css"],
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
   safelist: [
