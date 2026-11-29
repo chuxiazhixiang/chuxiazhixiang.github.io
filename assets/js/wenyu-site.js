@@ -4,8 +4,6 @@
   const siteRootUrl = new URL("../../", scriptUrl);
   const zundaPatternUrl = new URL("../img/zunda-pattern.png", scriptUrl).href;
   const zundamonPatternUrl = new URL("../img/zundamon-pattern.png", scriptUrl).href;
-  const faviconUrl = new URL("../img/zundamon-favicon.png", scriptUrl).href;
-  const appleTouchIconUrl = new URL("../img/zundamon-apple-touch.png", scriptUrl).href;
   const easterEggSide = Math.random() < 0.5 ? "left" : "right";
   const easterEggPositionRandom = Math.random();
   const pageByPath = {
@@ -174,24 +172,6 @@
     `;
 
     navList.insertBefore(item, navList.querySelector(".toggle-container"));
-  };
-
-  const applySiteIcons = () => {
-    let favicon = document.querySelector('link[rel="icon"]');
-    if (!favicon) {
-      favicon = document.createElement("link");
-      favicon.rel = "icon";
-      document.head.append(favicon);
-    }
-    favicon.href = faviconUrl;
-
-    let appleTouchIcon = document.querySelector('link[rel="apple-touch-icon"]');
-    if (!appleTouchIcon) {
-      appleTouchIcon = document.createElement("link");
-      appleTouchIcon.rel = "apple-touch-icon";
-      document.head.append(appleTouchIcon);
-    }
-    appleTouchIcon.href = appleTouchIconUrl;
   };
 
   const renderZundaPattern = (pattern, side) => {
@@ -379,7 +359,6 @@
     refreshSortControl();
   };
 
-  applySiteIcons();
   createLanguageSwitch();
   createZundaDetails();
   let currentLanguage = getSavedLanguage();

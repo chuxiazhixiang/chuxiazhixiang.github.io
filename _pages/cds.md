@@ -23,7 +23,10 @@ sitemap: false
     </div>
 
     <div class="disc-stage" data-disc-stage aria-hidden="true">
-      <img src="{{ '/assets/img/cd-hologram.png' | relative_url }}" alt="" data-disc>
+      <img
+        src="{% if cd_count > 0 %}data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7{% else %}{{ '/assets/img/cd-hologram.png' | relative_url }}{% endif %}"
+        alt="" data-disc decoding="async"
+      >
       {% for cd in site.data.cds %}
         {% if cd.cover %}
           <span data-cd-cover-option data-cover-src="{{ cd.cover | relative_url | escape }}" hidden></span>
@@ -78,7 +81,7 @@ sitemap: false
           >
             {% if cd.cover and cd.scans %}
               <button class="cd-cover-button" type="button" data-cd-open-scans aria-haspopup="dialog">
-                <img src="{{ cd.cover | relative_url | escape }}" alt="{{ cd.album | escape }}" loading="lazy" decoding="async">
+                <img src="{{ cd.cover | replace: '/assets/img/cds/', '/assets/img/cds/cover-thumbs/' | relative_url | escape }}" alt="{{ cd.album | escape }}" loading="lazy" decoding="async">
                 <span class="cd-cover-action" data-i18n="cd.openScans">Scans</span>
               </button>
               <template data-cd-scans>
@@ -95,7 +98,7 @@ sitemap: false
                 {% endfor %}
               </template>
             {% elsif cd.cover %}
-              <img src="{{ cd.cover | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+              <img src="{{ cd.cover | replace: '/assets/img/cds/', '/assets/img/cds/cover-thumbs/' | relative_url | escape }}" alt="" loading="lazy" decoding="async">
             {% endif %}
             <div>
               <strong>{{ cd.album | escape }}</strong><span>{{ cd.artist | escape }}</span><small>{{ cd.year }}</small>
