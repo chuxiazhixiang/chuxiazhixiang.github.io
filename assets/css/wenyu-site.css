@@ -75,6 +75,17 @@ body {
   letter-spacing: 0;
 }
 
+body.sticky-bottom-footer {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  flex-direction: column;
+}
+
+body.sticky-bottom-footer > .container[role="main"] {
+  flex: 1 0 auto;
+}
+
 .zunda-gutter-pattern {
   position: fixed;
   z-index: 0;
