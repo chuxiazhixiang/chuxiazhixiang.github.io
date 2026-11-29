@@ -1,0 +1,5 @@
+:root {
+  --wm-font-latin: "Times New Roman";
+  --wm-font-cjk: "DengXian", "等线", "Microsoft YaHei";
+  --wm-font-family: var(--wm-font-latin), var(--wm-font-cjk), serif;
+}
