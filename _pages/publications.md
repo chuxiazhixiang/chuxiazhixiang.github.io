@@ -7,7 +7,7 @@ nav: true
 nav_order: 1
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/wenyu-site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/wenyu-site.css' | relative_url | bust_file_cache }}">
 
 <div class="academic-placeholder-page">
   <p>

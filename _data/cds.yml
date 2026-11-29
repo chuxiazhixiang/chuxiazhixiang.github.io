@@ -946,7 +946,6 @@
       width: 1772
       height: 1382
       part: "Inside tray"
-      redaction: puzzle
     - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-a/03-back.bin
       width: 1772
       height: 1382
@@ -1001,7 +1000,6 @@
       width: 1772
       height: 1382
       part: "Inside tray"
-      redaction: puzzle
     - image: /assets/img/cds/scans/umicha-2024-meguru-hibishi-b/03-back.bin
       width: 1772
       height: 1382
