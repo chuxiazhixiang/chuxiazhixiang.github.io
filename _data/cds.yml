@@ -204,13 +204,139 @@
 - album: "KIKUOWORLD 初回限定"
   artist: "きくお"
   year: 2011
-  updated: "2026-11-29"
+  updated: "2026-12-03"
   cover: /assets/img/cds/cd-2011-1eb660f495e7.webp
+
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "KIKUOWORLD 初回限定 復刻版"
   artist: "きくお"
   year: 2011
-  updated: "2026-11-29"
+  updated: "2026-12-03"
   cover: /assets/img/cds/cd-2011-4aa7549c2d74.webp
+
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/02-disc.bin
+      width: 1427
+      height: 1427
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2011-kikuoworld-limited-reissue/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "きくおミク"
   artist: "きくお"
   year: 2011
@@ -353,8 +479,71 @@
 - album: "きくおミク2"
   artist: "きくお"
   year: 2012
-  updated: "2026-11-29"
+  updated: "2026-12-03"
   cover: /assets/img/cds/cd-2012-7f36c1415c02.webp
+
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "きくおミク2 a"
   artist: "きくお"
   year: 2012
