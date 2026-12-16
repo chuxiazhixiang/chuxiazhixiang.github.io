@@ -3,8 +3,25 @@
 - album: "At First"
   artist: "Asian melancholic"
   year: 2015
-  updated: "2026-11-29"
+  updated: "2026-12-16"
   cover: /assets/img/cds/cd-2015-cd631ee51cee.webp
+  scans:
+    - image: /assets/img/cds/scans/asian-melancholic-2015-at-first/01-cover.bin
+      width: 1429
+      height: 1406
+      part: "Front"
+    - image: /assets/img/cds/scans/asian-melancholic-2015-at-first/01-cover-inner.bin
+      width: 1429
+      height: 1406
+      part: "Inside cover"
+    - image: /assets/img/cds/scans/asian-melancholic-2015-at-first/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/asian-melancholic-2015-at-first/03-obi.bin
+      width: 590
+      height: 1418
+      part: "Obi"
 - album: "輪廻"
   artist: "ATOLS"
   year: 2026
@@ -474,8 +491,50 @@
 - album: "KIKUOWORLD2"
   artist: "きくお"
   year: 2012
-  updated: "2026-11-29"
+  updated: "2026-12-16"
   cover: /assets/img/cds/cd-2012-3ce1aae3a149.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/01-booklet-005.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuoworld2/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "きくおミク2"
   artist: "きくお"
   year: 2012
@@ -547,8 +606,70 @@
 - album: "きくおミク2 a"
   artist: "きくお"
   year: 2012
-  updated: "2026-11-29"
+  updated: "2026-12-16"
   cover: /assets/img/cds/cd-2012-c2b3c8f59bf0.webp
+  scans:
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/02-disc.bin
+      width: 1427
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/kikuo-2012-kikuo-miku2-a/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "KIKUOWORLD3"
   artist: "きくお"
   year: 2013
