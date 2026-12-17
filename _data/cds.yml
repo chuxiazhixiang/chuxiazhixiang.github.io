@@ -1056,7 +1056,7 @@
 - album: "ずんだバンド"
   artist: "なみぐる"
   year: 2024
-  updated: "2026-11-29"
+  updated: "2026-12-17"
   cover: /assets/img/cds/cd-2024-af28a8f65249.webp
   scans:
     - image: /assets/img/cds/scans/cd-2024-af28a8f65249/01-cover.bin
@@ -1068,6 +1068,11 @@
       height: 1427
       part: "Disc"
       redaction: qr
+    - image: /assets/img/cds/scans/cd-2024-af28a8f65249/03-back.bin
+      width: 1494
+      height: 1478
+      part: "Back"
+      redaction: signature
 - album: "ずんだバンド with をとは"
   artist: "なみぐる"
   year: 2025
@@ -1111,6 +1116,83 @@
       width: 704
       height: 689
       part: "Sticker"
+- album: "NIGHT HIKE feat.梓川"
+  artist: "なみぐる"
+  year: 2026
+  updated: "2026-12-17"
+  cover: /assets/img/cds/namigroove-2026-night-hike-azusagawa.webp
+  scans:
+    - image: /assets/img/cds/scans/namigroove-2026-night-hike-azusagawa/01-disc.bin
+      width: 952
+      height: 952
+      part: "Disc"
+- album: "NIGHT HIKE Compilation Vol.1&2"
+  artist: "NIGHT HIKE"
+  year: 2026
+  updated: "2026-12-17"
+  cover: /assets/img/cds/night-hike-2026-compilation-vol-1-2.webp
+  scans:
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-001.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 1
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-002.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 2
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-003.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 3
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-004.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 4
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-005.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 5
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-006.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 6
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-007.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 7
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-008.bin
+      width: 2836
+      height: 1418
+      part: "Booklet"
+      page: 8
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/01-booklet-009.bin
+      width: 1418
+      height: 1418
+      part: "Booklet"
+      page: 9
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/02-disc.bin
+      width: 1426
+      height: 1426
+      part: "Disc"
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/03-back-inner.bin
+      width: 1772
+      height: 1382
+      part: "Inside tray"
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/03-back.bin
+      width: 1772
+      height: 1382
+      part: "Back"
+    - image: /assets/img/cds/scans/night-hike-2026-compilation-vol-1-2/04-obi.bin
+      width: 650
+      height: 1418
+      part: "Obi"
 - album: "日本の夜"
   artist: "平田義久"
   year: 2025
